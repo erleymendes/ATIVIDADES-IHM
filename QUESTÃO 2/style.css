@@ -1,0 +1,29 @@
+#topo {
+    background-color: #f5deb3;
+    color: #3a3a3a;
+    font-family: Georgia, serif;
+}
+
+.importante {
+    background-color: #dcedc8;
+    color: #33691e;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+article, p {
+    font-family: Verdana, sans-serif;
+}
+
+section p {
+    color: #1e3d59;
+}
+
+main article p {
+    color: #6a1b9a;
+}
+
+footer {
+    background-color: #eceff1;
+    color: #424242;
+    font-family: Arial, sans-serif;
+}
